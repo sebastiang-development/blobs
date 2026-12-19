@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Blobs</title>
+<style>
+  /* Bewusst keine externen Schriften/Ressourcen: jede externe Einbindung
+     (z. B. Google Fonts) wäre selbst wieder ein Datenschutzproblem. */
+  :root{
+    --ink:#16191d;
+    --ink-soft:#4a5158;
+    --rule:#dfe3e6;
+    --accent:#2f6f5e;
+    --paper:#fbfcfc;
+    --mark:#fff2bf;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  main{max-width:44rem;margin:0 auto;padding:3rem 1.25rem 5rem}
+  header{border-bottom:2px solid var(--accent);padding-bottom:1.25rem;margin-bottom:2.5rem}
+  h1{font:600 1.75rem/1.25 Georgia,"Times New Roman",serif;margin:0 0 .5rem}
+  h2{font:600 1.15rem/1.3 Georgia,"Times New Roman",serif;color:var(--accent);
+     margin:2.75rem 0 .75rem;padding-top:.25rem;border-top:1px solid var(--rule)}
+  h3{font-size:1rem;font-weight:600;margin:1.75rem 0 .4rem}
+  p,li{color:var(--ink-soft)}
+  p{margin:.75rem 0}
+  ul{padding-left:1.25rem;margin:.75rem 0}
+  li{margin:.35rem 0}
+  .meta{font-size:.875rem;color:var(--ink-soft);margin:0}
+  .lead{color:var(--ink);font-size:1.02rem}
+  mark{background:var(--mark);color:var(--ink);padding:.1em .3em;border-radius:2px;font-weight:600}
+  table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.925rem}
+  th,td{text-align:left;vertical-align:top;padding:.6rem .7rem;border-bottom:1px solid var(--rule)}
+  th{color:var(--ink);font-weight:600;background:#f2f5f4}
+  td{color:var(--ink-soft)}
+  a{color:var(--accent)}
+  address{font-style:normal;color:var(--ink-soft);margin:.75rem 0}
+  footer{margin-top:3.5rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:.875rem}
+  .note{background:#f2f5f4;border-left:3px solid var(--accent);padding:.85rem 1rem;margin:1.25rem 0;font-size:.925rem}
+  @media print{body{background:#fff} .note{background:#fff}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Datenschutzerklärung für die App „Blobs“</h1>
+  <p class="meta">Stand: 19.12.2026 · Gilt für die Android-App <code>com.sebastian.blobs</code> ab Fassung 15.4.04</p>
+</header>
+
+<p class="lead">Blobs ist ein Sammelspiel, das deine Schritte zählt. Der
+Grundsatz vorweg: <mark>Deine Schritte und dein Spielstand bleiben auf deinem
+Gerät.</mark> Es gibt keinen eigenen Server, kein Nutzerkonto, keine Anmeldung,
+keine Werbung und keine Käufe. Die App hat <strong>keinen Zugriff auf das
+Internet</strong>. Nach außen geht nur, was du uns selbst schickst
+(Abschnitt 5).</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Verantwortlich für die Datenverarbeitung im Sinne von Art. 4 Nr. 7 DSGVO ist:</p>
+<address>
+  Sebastian Geiger<br>
+  E-Mail: <a href="mailto:sebastiang.development@gmail.com">sebastiang.development@gmail.com</a>
+</address>
+<p>Ein Datenschutzbeauftragter ist nicht bestellt, da die gesetzlichen
+Voraussetzungen hierfür nicht vorliegen.</p>
+
+<h2>2. Überblick: Was die App verarbeitet</h2>
+<table>
+  <tr><th>Datenart</th><th>Bleibt lokal?</th><th>Empfänger</th></tr>
+  <tr><td>Schrittzahl je Tag</td><td>Ja, ausschließlich auf deinen Geräten</td><td>keine</td></tr>
+  <tr><td>Spielstand: Blobs, Gegenstände, Währungen, Fortschritt</td>
+      <td>Ja, ausschließlich auf dem Gerät</td><td>keine</td></tr>
+  <tr><td>Einstellungen wie Sprache, Darstellung, Erinnerungszeiten</td>
+      <td>Ja, ausschließlich auf dem Gerät</td><td>keine</td></tr>
+  <tr><td>Automatische Sicherungen des Spielstands, verschlüsselt</td>
+      <td>Ja &mdash; in der App und als Kopie im Ordner <code>Documents/Blobs</code></td>
+      <td>keine</td></tr>
+  <tr><td>E-Mail-Adresse, Nachricht, Protokoll oder Absturzbericht &mdash;
+      <strong>nur</strong>, wenn du uns selbst etwas schickst</td>
+      <td>Nein</td><td>wir, bzw. wen du beim Teilen auswählst</td></tr>
+</table>
+<div class="note">Die App enthält keine Werbung, keine In-App-Käufe, keine
+Analyse, keine Reichweitenmessung und keine Absturzberichte an Dritte, und sie
+legt keine Nutzungsprofile an. Sie hat nicht einmal die Berechtigung, sich mit
+dem Internet zu verbinden.</div>
+
+<h2>3. Schrittdaten</h2>
+
+<h3>Woher die Schritte kommen</h3>
+<p>Du wählst beim ersten Start eine Quelle. Zur Wahl stehen:</p>
+<ul>
+  <li>der <strong>Schrittzähler-Sensor deines Geräts</strong> über die
+      Android-Berechtigung zur körperlichen Aktivität
+      (<code>ACTIVITY_RECOGNITION</code>) — das ist die empfohlene Einstellung</li>
+  <li><strong>Health Connect</strong>, Datentyp Schritte — optional</li>
+</ul>
+<p>Ohne Health Connect ist die App vollständig benutzbar.</p>
+
+<h3>Wozu</h3>
+<p>Ausschließlich, um die Kernfunktion bereitzustellen: aus deinen Schritten
+Fortschritt, Belohnungen und Sammelinhalte abzuleiten.</p>
+
+<h3>Rechtsgrundlage</h3>
+<p>Schrittdaten sind Gesundheitsdaten im Sinne von Art. 9 DSGVO. Sie werden
+ausschließlich auf Grundlage deiner ausdrücklichen Einwilligung nach
+Art. 9 Abs. 2 lit. a DSGVO in Verbindung mit Art. 6 Abs. 1 lit. a DSGVO
+verarbeitet. Die Einwilligung erteilst du über die Systemabfrage von Android
+beziehungsweise Health Connect.</p>
+
+<h3>Speicherung, Weitergabe und Löschung</h3>
+<ul>
+  <li>Die Daten liegen ausschließlich lokal auf deinem Gerät, in der
+      Datenbank der App.</li>
+  <li>Wir erhalten keine Kenntnis von diesen Daten &mdash; außer du schickst
+      uns selbst das Protokoll der App (Abschnitt 5).</li>
+  <li>Es findet keine Weitergabe an Dritte statt. Kein Verkauf, keine
+      Übermittlung an Datenhändler, Versicherungen oder Arbeitgeber.</li>
+  <li>Der Spielstand wird <strong>nicht</strong> in Googles Cloud-Sicherung
+      übernommen. Wer ihn auf ein neues Gerät bringen will, erzeugt in der App
+      unter „Einstellungen → Daten und Sicherung → Backup erstellen“ eine Datei im
+      Ordner <code>Documents/Blobs</code> und spielt sie dort wieder ein — wohin
+      du sie von dort aus kopierst, entscheidest du selbst.</li>
+  <li>Ist die <strong>automatische Sicherung</strong> eingeschaltet, legt die
+      App einmal am Tag einen verschlüsselten Spielstand an: in der App und als
+      Kopie im Ordner <code>Documents/Blobs</code> deines Geräts. Die Kopie
+      bleibt auch nach einer Deinstallation liegen, damit du deinen Stand
+      zurückholen kannst; löschen kannst du sie jederzeit mit einer Dateiverwaltung.</li>
+  <li>Du kannst deine Einwilligung jederzeit widerrufen: über die
+      App-Berechtigungen in den Android-Einstellungen oder über die
+      Health-Connect-Einstellungen. Der Widerruf wirkt für die Zukunft.</li>
+  <li>Die Daten in der App werden gelöscht, wenn du die App deinstallierst
+      oder in den Android-Einstellungen ihren Speicher leerst. Kopien im Ordner
+      <code>Documents/Blobs</code> bleiben, bis du sie selbst löschst.</li>
+</ul>
+
+<div class="note">Diese App ist kein Medizinprodukt. Sie dient nicht der
+Diagnose, Behandlung, Heilung oder Vorbeugung von Krankheiten. Wende dich bei
+gesundheitlichen Fragen an medizinisches Fachpersonal.</div>
+
+<h2>4. Smartwatch</h2>
+<p>Wenn du Blobs zusätzlich auf einer <strong>Wear-OS-Uhr</strong> installierst,
+schickt die Uhr ihre Schrittzahlen an die App auf deinem Handy. Das läuft über
+die Google-Play-Dienste auf beiden Geräten (die sogenannte Datenschicht von
+Wear OS) und nicht über einen Server von uns. Sind Handy und Uhr nicht direkt
+verbunden, kann Google die Daten verschlüsselt über seine eigenen Server
+weiterreichen; dafür gelten Googles Bedingungen
+(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
+Ohne Uhr findet dieser Austausch nicht statt.</p>
+
+<h2>5. Rückmeldung, Protokoll und Absturzberichte</h2>
+<p>In den Einstellungen kannst du uns eine <strong>Rückmeldung</strong> schreiben,
+das <strong>Protokoll</strong> der App mitschicken oder einen
+<strong>Absturzbericht</strong> teilen. Jedes Mal öffnet sich dein Mailprogramm
+oder der Teilen-Dialog von Android mit vorbereitetem Inhalt; abgeschickt wird
+nur, was du selbst abschickst, und nur an den Empfänger, den du wählst.</p>
+<ul>
+  <li>Wir erhalten dann deine <strong>E-Mail-Adresse</strong>, deine
+      Nachricht und die Angaben zu App-Fassung, Gerät und Android-Version,
+      die der vorbereitete Text enthält &mdash; du kannst sie vor dem Senden
+      löschen.</li>
+  <li>Das <strong>Protokoll</strong> beschreibt, was die App in den letzten
+      sieben Tagen getan hat, vor allem beim Zählen der Schritte. Es enthält
+      deshalb <strong>Schrittzahlen und Zeitpunkte</strong>, aber keinen
+      Spielstand.</li>
+  <li>Ein <strong>Absturzbericht</strong> entsteht, wenn die App unerwartet
+      beendet wird, und bleibt zunächst nur auf deinem Gerät. Er enthält
+      App-Fassung, Zeitpunkt, Gerätemodell, Android-Version und die technische
+      Stelle, an der der Fehler auftrat &mdash; keine Schritte und keinen
+      Spielstand.</li>
+  <li>Wir nutzen diese Angaben nur, um deine Anfrage zu bearbeiten und Fehler
+      zu beheben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; für die
+      Schrittzahlen im Protokoll deine Einwilligung, die du mit dem Absenden
+      erteilst (Art. 9 Abs. 2 lit. a DSGVO).</li>
+  <li>Die E-Mails liegen in unserem Postfach bei Google (Gmail). Wir löschen
+      sie, wenn sie für die Anfrage nicht mehr gebraucht werden oder du es
+      verlangst.</li>
+</ul>
+
+<h2>6. Berechtigungen der App</h2>
+<table>
+  <tr><th>Berechtigung</th><th>Wofür</th></tr>
+  <tr><td>Körperliche Aktivität (<code>ACTIVITY_RECOGNITION</code>)</td>
+      <td>Schrittzahl vom Sensor des Geräts lesen</td></tr>
+  <tr><td>Health Connect – Schritte</td>
+      <td>Schritte aus Health Connect und daran angebundenen Apps übernehmen;
+          nur wenn du diese Quelle wählst</td></tr>
+  <tr><td>Health Connect – Daten im Hintergrund abrufen</td>
+      <td>Schritte nachzählen, während die App geschlossen ist; nur mit
+          Health Connect als Quelle</td></tr>
+  <tr><td>Benachrichtigungen</td>
+      <td>Erinnerungen, die du selbst einrichtest</td></tr>
+  <tr><td>Start nach dem Neustart des Geräts</td>
+      <td>Das Schrittzählen im Hintergrund und die eingerichteten Erinnerungen
+          nach einem Neustart wieder einplanen</td></tr>
+  <tr><td>Vibration (<code>VIBRATE</code>)</td>
+      <td>Kurzes Vibrieren im Spiel; abschaltbar in den Einstellungen</td></tr>
+  <tr><td>Hintergrundarbeit (<code>WAKE_LOCK</code>,
+      <code>FOREGROUND_SERVICE</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+      <td>Von Androids Bibliothek für Hintergrundaufgaben mitgebracht, mit der
+          Blobs Schritte nachzählt und das Widget aktualisiert. Der
+          Netzwerkstatus wird dabei nur abgefragt, nicht genutzt.</td></tr>
+</table>
+<p>Die App hat <strong>keine Internet-Berechtigung</strong> und enthält keinen
+Netzwerkcode: keinen eigenen Server, keine Analyse, keinen Absturzmeldedienst,
+keine Werbung. <strong>Deine Spieldaten und Schritte verlassen das Gerät
+nicht</strong> &mdash; außer zwischen deinem Handy und deiner Uhr
+(Abschnitt 4) und wenn du uns selbst etwas schickst (Abschnitt 5).</p>
+<p>Alle Berechtigungen kannst du jederzeit in den Android-Systemeinstellungen
+entziehen. Einzelne Funktionen stehen dann nicht mehr zur Verfügung.</p>
+
+<h2>7. Speicherdauer</h2>
+<p>Die Daten in der App bleiben auf deinem Gerät, bis du die App deinstallierst
+oder ihren Speicher in den Android-Einstellungen leerst; Kopien der
+automatischen Sicherung im Ordner <code>Documents/Blobs</code>, bis du sie
+löschst. E-Mails an uns löschen wir, sobald sie nicht mehr gebraucht werden
+oder du es verlangst.</p>
+
+<h2>8. Deine Rechte</h2>
+<p>Du hast nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung
+(Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18),
+Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21) sowie das Recht,
+eine erteilte Einwilligung jederzeit zu widerrufen.</p>
+<p>Was auf deinem Gerät liegt, erhalten wir nicht &mdash; darüber
+entscheidest du selbst über die Android-Einstellungen. Zu E-Mails, die du uns
+geschickt hast, geben wir Auskunft und löschen sie auf Wunsch. Für alles
+erreichst du uns unter
+<a href="mailto:sebastiang.development@gmail.com">sebastiang.development@gmail.com</a>.</p>
+<p>Außerdem steht dir ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde
+zu, insbesondere in dem Mitgliedstaat deines Aufenthaltsorts.</p>
+
+<h2>9. Kinder</h2>
+<p>Die App richtet sich an Menschen ab 13 Jahren, nicht gezielt an Kinder, und
+erhebt wissentlich keine Daten von Kindern.</p>
+
+<h2>10. Hosting dieser Seite</h2>
+<p>Diese Seite wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin
+P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet
+GitHub technisch notwendige Verbindungsdaten wie deine IP-Adresse. Auf diese
+Verarbeitung haben wir keinen Einfluss; Einzelheiten stehen in der
+Datenschutzerklärung von GitHub.</p>
+
+<h2>11. Änderungen dieser Erklärung</h2>
+<p>Ändert sich die App, wird diese Erklärung mit derselben Fassung angepasst.
+Maßgeblich ist der oben genannte Stand.</p>
+<p>Bis Fassung 15.4.03 enthielt die App Werbung von Google AdMob und
+In-App-Käufe über Google Play und hatte dafür Zugriff auf das Internet. Seit
+Fassung 15.4.04 gibt es beides nicht mehr. Wer noch eine ältere Fassung nutzt,
+bekommt mit dem nächsten Update die neue.</p>
+</main>
+</body>
+</html>
